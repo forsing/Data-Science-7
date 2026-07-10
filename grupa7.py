@@ -369,5 +369,5 @@ Kola: 4648 | seed=39 | 7/39 | grupa7
 
 === pravilo → next (grupa 7) ===
 rule: {'last_draw': [3, 7, 12, 13, 18, 24, 29], 'target_sum': 111.07, 'kalman_level': 111.07}
-next: [2, 9, 11, 19, 25, 26, 35]
+next: [2, x, 11, y, 25, z, 35]
 """
